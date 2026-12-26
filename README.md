@@ -14,7 +14,7 @@
   Evaluate your drafted squad using the advanced Franchise Strength rating system.<br />
   Experience sub-second latency bidding backed by a sophisticated hybrid database architecture.
 
-  [Play Now](https://crickauction.in) • [Documentation](#documentation) • [Releases](https://github.com/dhruvpatel0606/crick-auction/releases) • [Contributing](#develop-and-contribute)
+  [Play Now](https://crick-auction-live.vercel.app/) • [Documentation](#documentation) • [Releases](https://github.com/dhruvpatel0606/crick-auction/releases) • [Contributing](#develop-and-contribute)
   <br />
   <br />
 </div>
